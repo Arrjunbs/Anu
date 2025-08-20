@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>@nuu</title>
+    <style>
+        
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            background-color: #D2D2D2;
+            background-image:
+            repeating-linear-gradient(
+                to right, transparent 0 100px,
+                #25283b22 100px 101px
+            ),
+            repeating-linear-gradient(
+                to bottom, transparent 0 100px,
+                #25283b22 100px 101px
+            );
+        }
+        
+        body::before{
+            position: absolute;
+            width: min(1400px, 90vw);
+            top: 10%;
+            left: 50%;
+            height: 90%;
+            transform: translateX(-50%);
+            content: '';
+            background-image: url(images/bg.png);
+            background-size: 100%;
+            background-repeat: no-repeat;
+            background-position: top center;
+            pointer-events: none;
+        }
+    </style>
+    <link rel="stylesheet" href="anupama.css">
+</head>
+<body>
+
+    <div class="banner">
+        <div class="slider" style="--quantity: 10">
+            <div class="item" style="--position: 1"><img src="/photo_2025-08-20_17-03-32.jpg" alt=""></div>
+            <div class="item" style="--position: 2"><img src="/photo_2025-08-20_17-03-38.jpg" alt=""></div>
+            <div class="item" style="--position: 3"><img src="/photo_2025-08-20_17-03-39.jpg" alt=""></div>
+            <div class="item" style="--position: 4"><img src="/photo_2025-08-20_17-03-36.jpg" alt=""></div>
+            <div class="item" style="--position: 5"><img src="/photo_2025-08-20_17-03-39.jpg" alt=""></div>
+            <div class="item" style="--position: 6"><img src="/photo_2025-08-20_17-03-41.jpg" alt=""></div>
+            <div class="item" style="--position: 7"><img src="/photo_2025-08-20_17-03-42.jpg" alt=""></div>
+            <div class="item" style="--position: 8"><img src="/photo_2025-08-20_17-03-40.jpg" alt=""></div>
+            <div class="item" style="--position: 9"><img src="/photo_2025-08-20_17-03-45.jpg" alt=""></div>
+            <div class="item" style="--position: 10"><img src="/photo_2025-08-20_17-11-06.jpg" alt=""></div>
+        </div>
+        <div class="content">
+            <h1 class="text" data-content="HELLO ANUU">
+                HELLO ANUU
+            </h1>
+            <div class="author">
+                <p><b>You are my most favourite in this entireuniverse</b></p>
+                
+            </div>
+            <div class="model"></div>
+        </div>
+    </div>
+    
+</body>
+</html>
